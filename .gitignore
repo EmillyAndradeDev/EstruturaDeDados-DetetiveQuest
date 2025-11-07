@@ -1,0 +1,30 @@
+# Executaveis 
+a.out
+
+# Arquivos objeto 
+*.o
+*.obj
+
+# Arquivos executaveis 
+*.exe
+*.bin
+*.out
+*.elf
+
+# Visual Studio Code
+.vscode/
+
+# Vim/NeoVim
+*~
+*.swp
+.netrwhist
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Logs e arquivos temporarios
+*.log
+*.tmp
